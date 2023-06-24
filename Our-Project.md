@@ -22,4 +22,6 @@ Overall, CRM plays a crucial role in helping businesses build and maintain stron
 
 # Our Project Structure
 
+Our CRM software allows for efficient management of customer relationships and the creation of tasks for different customers. You can create and update customer profiles, as well as organize tasks for each customer. The software promotes teamwork, provides comprehensive tracking of customer activities, and helps prioritize tasks. With our CRM software, you can work efficiently, better serve your customers, and increase the success of your business. Give it a try now!
+
 # 
